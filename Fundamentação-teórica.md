@@ -9,6 +9,8 @@
 
 # Processamento digital de imagens
 
+O processamento digital de imagens consiste em tratar a imagem para que sejam obtidas informações
+
 [[Algoritmos de Processamento]]
 
 [[OpenCV]]
