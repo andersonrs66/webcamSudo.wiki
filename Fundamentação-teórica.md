@@ -9,7 +9,7 @@
 
 # Processamento digital de imagens
 
-O processamento digital de imagens consiste em tratar a imagem para que sejam obtidas informações
+O processamento digital de imagens consiste em tratar a imagem com a finalidade de extrair informações dela.
 
 [[Algoritmos de Processamento]]
 
