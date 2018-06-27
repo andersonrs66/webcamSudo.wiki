@@ -1,0 +1,1 @@
+é um Single Board Computer(SBC) do tamanho de um cartão de crédito desenvolvido pela Raspberry Pi Foundation com a intenção de promover o ensino das bases da ciência da computação nas escolas.
